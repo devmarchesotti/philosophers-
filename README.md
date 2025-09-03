@@ -1,2 +1,2 @@
 # philosophers-
-Learning thread in C
+Learning threads in C
